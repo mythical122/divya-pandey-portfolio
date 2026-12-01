@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and caches
+*.log
+.cache/
+dist/
+coverage/
+tmp/
+temp/
